@@ -1,0 +1,9 @@
+tensorflow[and-cuda]==2.18.0
+numpy==2.0.2
+h5py
+tifffile
+rasterio
+matplotlib
+opencv-python
+scikit-learn
+pandas

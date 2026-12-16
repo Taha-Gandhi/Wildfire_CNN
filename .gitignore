@@ -1,0 +1,26 @@
+# Python environments
+environment/
+environment_linux/
+.venv/
+__pycache__/
+*.pyc
+
+# Model files
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Large datasets
+dataset/Burned area/
+dataset/Ignition_points/
+*.tif
+*.tiff
+
+# Training outputs
+results/
+results_linux/
+
+# Temporary files
+.ipynb_checkpoints/
+.DS_Store
